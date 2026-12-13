@@ -1,4 +1,4 @@
-TITRE = "Mon application"
+TITRE = "Gestion des étudiants"
 
 def accueil():
     print(TITRE)
