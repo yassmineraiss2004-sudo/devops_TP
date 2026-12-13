@@ -1,4 +1,4 @@
-TITRE = "Gestion des cours"
+TITRE = "Gestion des étudiants et des cours"
 
 def accueil():
     print(TITRE)
